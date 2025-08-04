@@ -8,7 +8,12 @@ C'est mon projet principal, avec :
 - 💬 Pictochat, un chat seul ou à plusieurs avec une IA
 - 🍃 Et bien d'autres !
 </br></br>
-### 💻 Mes autres projets
+### 💻 Ma passion - le reverse-engineering sur Ratchet & Clank
+On casse le code du jeu avec : 
+- 📦 [Racman](https://github.com/MichaelRelaxen/racman) (Mod menu)
+- 📦 Je suis le premier à avoir réalisé une version PCSX2 : [PracMan](https://github.com/NathKaden/PracMan_PCSX2)
+</br></br>
+### 🔗 Mes autres projets
 🎓 Découvrez mes projets universitaire tels que :
 - 🔪 Une Application Web réalisée avec Laravel [LetMeCook](https://letmecook.beskarfox.com/)
 - 🍵 On a aussi réalisé des petits projets Java comme une [Ardoise magique](https://github.com/Alexandre-Meunier/Ardoise-magique-Java)
