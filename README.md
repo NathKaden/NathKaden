@@ -11,7 +11,8 @@ C'est mon projet principal, avec :
 ### 💻 Ma passion - le reverse-engineering sur Ratchet & Clank
 On casse le code du jeu avec : 
 - 📦 [Racman](https://github.com/MichaelRelaxen/racman) (Mod menu)
-- 📦 Je suis le premier à avoir réalisé une version PCSX2 : [PracMan](https://github.com/NathKaden/PracMan_PCSX2)
+- 📦 J'ai réalisé un Mod Pvp : [Rac1 Multiplayer Pvp](https://github.com/NathKaden/Rac1MulPvp)
+- 📦 J'ai réalisé une version PCSX2 (POC) : [PracMan](https://github.com/NathKaden/PracMan_PCSX2)
 </br></br>
 ### 🔗 Mes autres projets
 🎓 Découvrez mes projets universitaire tels que :
