@@ -4,20 +4,15 @@
 </br></br>
 ### 🌐 Mon site Web - [beskarfox.com](https://beskarfox.com)
 C'est mon projet principal, avec : 
-- 📦 Files, un gestionnaire de fichiers personnel (ou non)
-- 💬 Pictochat, un chat seul ou à plusieurs avec une IA
+- 📦 Medias, un service de streaming auto-hébergé
+- 💬 Tout est chez moi, les stats de mon serveur sont sur [stats.beskarfox.com](https://stats.beskarfox.com)
 - 🍃 Et bien d'autres !
 </br></br>
 ### 💻 Ma passion - le reverse-engineering sur Ratchet & Clank
-On casse le code du jeu avec : 
-- 📦 [Racman](https://github.com/MichaelRelaxen/racman) (Mod menu)
 - 📦 J'ai réalisé un Mod Pvp : [Rac1 Multiplayer Pvp](https://github.com/NathKaden/Rac1MulPvp)
-- 📦 J'ai réalisé une version PCSX2 (POC) : [PracMan](https://github.com/NathKaden/PracMan_PCSX2)
 </br></br>
 ### 🔗 Mes autres projets
-🎓 Découvrez mes projets universitaire tels que :
-- 🔪 Une Application Web réalisée avec Laravel [LetMeCook](https://letmecook.beskarfox.com/)
-- 🍵 On a aussi réalisé des petits projets Java comme une [Ardoise magique](https://github.com/Alexandre-Meunier/Ardoise-magique-Java)
+🎓 Tous les anciens projets sont sur php.beskarfox.com
 
 ⛏️ Mes projets Minecraft :
   - [Mon ressouce pack](https://github.com/NathKaden/KadExtras/releases)
